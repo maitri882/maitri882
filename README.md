@@ -1,91 +1,128 @@
-<h1 align="center">Hi there, I'm Maitri Gupta 👋</h1>
+<div align="center">
 
-<p align="center">
-  💻 CS Undergrad &nbsp;|&nbsp; 🤖 ML Enthusiast &nbsp;|&nbsp; 🔐 Security Explorer &nbsp;|&nbsp; 📊 Data Nerd
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Maitri%20Gupta&fontSize=48&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20ML%20Enthusiast%20%7C%20Security%20Explorer&descAlignY=58&descSize=16&fontColor=ffffff" width="100%"/>
 
-<p align="center">
-  <a href="mailto:maitri9548@gmail.com">📧 maitri9548@gmail.com</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/maitrigupta">🔗 LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://github.com/maitri882">🐙 GitHub</a>
-</p>
+<br/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/maitrigupta)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maitri882)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maitri9548@gmail.com)
 
-### 🙋‍♀️ About Me
-
-I'm a B.Tech Computer Science student at **Quantum University, Roorkee** (2023–2027), passionate about building meaningful things with code. I enjoy working at the intersection of **Machine Learning**, **Data Analysis**, and **Software Development**.
-
-- 🌱 Currently exploring **Deep Learning** and **Generative AI**
-- 🔍 Interested in **Web Development** and **Software Engineering**
-- ✏️ Hobbies: Sketching, Reading Books, and Watching Podcasts
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+## 👩‍💻 About Me
+
+```python
+class Maitri:
+    university  = "Quantum University, Roorkee"
+    degree      = "B.Tech in Computer Science Engineering"
+    year        = "2nd Year (2023–2027)"
+    location    = "Saharanpur, Uttar Pradesh 🇮🇳"
+    interests   = ["Machine Learning", "Data Analysis", "Web Development"]
+    hobbies     = ["Sketching ✏️", "Reading Books 📚", "Watching Podcasts 🎙️"]
+    currently   = "Exploring Deep Learning & Generative AI"
+```
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Libraries & Tools**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-**Core Subjects**
-
-`Data Structures` &nbsp; `DBMS` &nbsp; `Machine Learning`
-
----
-
-### 🚀 Projects
-
-#### 📈 [StockVision AI](https://github.com/maitri882) — Intelligent Stock Market Analysis & Prediction
-> *Python · Machine Learning · Pandas · NumPy · Matplotlib*
-
-- Built an ML-based web app for stock market analysis and trend prediction
-- Performed data preprocessing, feature engineering, and exploratory data analysis
-- Developed predictive models to forecast stock performance from historical data
-- Created visualizations to communicate stock trends and prediction insights
+</div>
 
 ---
 
-#### 🔐 [ShieldAuth](https://github.com/maitri882) — Secure Desktop Authentication System
-> *Python · Cybersecurity · Authentication · GUI*
+## 🚀 Featured Projects
 
-- Designed a desktop authentication system with Two-Factor Authentication (2FA)
-- Implemented password hashing and secure credential management
-- Integrated email-based OTP verification for enhanced security
-- Built a GUI simulating real-world authentication workflows
+### 📈 StockVision AI — Stock Market Analysis & Prediction
+> `Python` `Machine Learning` `Pandas` `NumPy` `Matplotlib`
 
----
+| Feature | Detail |
+|---|---|
+| 🔧 Built | ML-based web app for stock market trend prediction |
+| 📊 Data | Feature engineering & EDA using Pandas and NumPy |
+| 🤖 Model | Predictive models trained on historical market data |
+| 📉 Visuals | Stock trend charts and prediction insight dashboards |
 
-### 📜 Certifications
+<br/>
 
-| Certificate | Platform | Year |
-|---|---|---|
-| Deep Learning & Data Science | Udemy | 2025 |
-| AI Prompt Engineering | Udemy | 2025 |
+### 🔐 ShieldAuth — Secure Desktop Authentication System
+> `Python` `Cybersecurity` `2FA` `GUI`
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maitri882&show_icons=true&theme=tokyonight&hide_border=true" alt="Maitri's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maitri882&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+| Feature | Detail |
+|---|---|
+| 🔒 Security | Two-Factor Authentication with password hashing |
+| 📧 OTP | Email-based OTP verification system |
+| 🖥️ UI | Graphical interface simulating real-world auth workflows |
+| 🛡️ Credentials | Secure credential management built-in |
 
 ---
 
-<p align="center">
-  <i>"Detail-oriented, adaptable, and always learning."</i>
-</p>
+## 📜 Certifications
+
+<div align="center">
+
+| 🏅 Certificate | 🏫 Platform | 📅 Year |
+|:---|:---|:---:|
+| Deep Learning & Data Science | ![Udemy](https://img.shields.io/badge/Udemy-EC5252?style=flat&logo=udemy&logoColor=white) | 2025 |
+| AI Prompt Engineering | ![Udemy](https://img.shields.io/badge/Udemy-EC5252?style=flat&logo=udemy&logoColor=white) | 2025 |
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=maitri882&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maitri882&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170"/>
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=maitri882&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## 🌟 Core Strengths
+
+<div align="center">
+
+`Problem Solving` &nbsp; `Logical Thinking` &nbsp; `Detail-Oriented` &nbsp; `Time Management` &nbsp; `Adaptability`
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%"/>
+
+*Thanks for visiting! Feel free to explore my repositories and connect with me.* 🌸
+
+![Profile Views](https://komarev.com/ghpvc/?username=maitri882&color=blueviolet&style=flat)
+
+</div>
